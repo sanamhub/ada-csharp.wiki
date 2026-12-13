@@ -4,7 +4,7 @@ Information about the loaded native library, and one process wide setting.
 
 | Member | Description |
 | --- | --- |
-| `PinnedVersion` | `const string`. The upstream Ada release this package is built and tested against, `4.0.0` in 0.1.1. |
+| `PinnedVersion` | `const string`. The upstream Ada release this package is built and tested against, `4.0.0` in 1.0.0. |
 | `NativeVersion` | The version the loaded native library reports |
 | `GetNativeVersionComponents()` | The same as `(int Major, int Minor, int Revision)` |
 | `MaxInputLength` | Largest input the parser accepts, in bytes. Get and set. Default `4294967295` (`uint.MaxValue`). |

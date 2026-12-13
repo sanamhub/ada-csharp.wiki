@@ -1,7 +1,7 @@
 API reference for [Ada.Url](https://github.com/sanamhub/ada-csharp), WHATWG URL parsing for .NET.
 
 Every example on these pages was run against the published package, and the outputs shown are
-what it printed. Current version: **0.1.1**.
+what it printed. Current version: **1.0.0**.
 
 ```bash
 dotnet add package Ada.Url
